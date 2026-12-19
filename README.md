@@ -15,7 +15,11 @@
 </p>
 
 <p align="center">
-  <sub>Mongoose · Zod · Passport.js</sub>
+  <img src="https://cdn.simpleicons.org/mongoose" height="40" alt="Mongoose" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/zod" height="40" alt="Zod" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/passport" height="40" alt="Passport.js" />
 </p>
 
 **Ferramentas | Tools**
