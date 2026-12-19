@@ -1,23 +1,8 @@
 # 👋 Olá, eu sou Guilherme Escobar | Hi, I'm Guilherme Escobar
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🇧🇷 Português
-
-Desenvolvedor em formação, com foco atual em JavaScript, Node.js e desenvolvimento de software por meio de projetos próprios.
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🇺🇸 English
-
-Developer in training, currently focused on JavaScript, Node.js and software development through personal projects.
-
-    </td>
-  </tr>
-</table>
+| 🇧🇷 Português | 🇺🇸 English |
+|---|---|
+| Desenvolvedor em formação, com foco atual em JavaScript, Node.js e desenvolvimento de software por meio de projetos próprios. | Developer in training, currently focused on JavaScript, Node.js and software development through personal projects. |
 
 ---
 
@@ -78,19 +63,11 @@ REST API for fabric inventory management, featuring create, read, update and del
 
 ## 📚 Próximos estudos | What I Plan to Learn
 
-**🇧🇷 Português**
 - TypeScript
 - NestJS
 - Arquitetura Hexagonal
 - Docker
 - Integração com APIs de Inteligência Artificial
-
-**🇺🇸 English**
-- TypeScript
-- NestJS
-- Hexagonal Architecture
-- Docker
-- AI API Integration
 
 ---
 
